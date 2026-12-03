@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="220" viewBox="0 0 320 220" role="img" aria-labelledby="guitar-title">
+  <title id="guitar-title">E-Gitarre</title>
+  <g transform="rotate(-32 160 110)" stroke="#15213d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#b9c9de">
+      <path d="M253 104v-9h9v9m2-1v-8h8v8m2-1v-8h8v8m2-1v-7h8v7m2-1v-7h8v7m2-1v-7h8v7"/>
+    </g>
+    <path d="M48 80c18 0 25 10 37 10 8 0 16-6 26-9 12-4 19 3 12 9-5 5-22 6-24 18-2 10 6 14 16 15 9 2 7 11 0 13-9 3-17-2-26 0-13 3-21 12-42 12-25 0-38-15-38-34 0-21 15-34 39-34Z" fill="#3264e6"/>
+    <path d="M18 127c8 11 18 14 31 14 19 0 28-8 39-10 10-2 15 2 22 2" fill="none" stroke="#90b4ff"/>
+    <path d="M42 110c10-9 27-9 43-6l17 11c-2 5 1 11 9 15-15-5-23-1-36 6-13 6-27 4-33-2-7-7-7-17 0-24Z" fill="#e2ecff"/>
+    <path d="M89 102l157 2 12 3v15l-12-5-157 3Z" fill="#53415e"/>
+    <path d="M246 104c12-3 31-4 46-5 13-1 20-5 23 0 5 8-7 11-22 13-16 2-23 10-33 10l-14-5Z" fill="#edb879"/>
+    <path d="M95 103v16m13-16v16m13-16v16m14-15v14m15-14v14m17-14v13m19-13v13m21-13v13m23-12v12m17-12v12" fill="none" stroke="#bfc6d7" stroke-width="1.25"/>
+    <path d="M51 101h9v23h-9z" fill="#acbfd7"/>
+    <path d="M66 101h9v23h-9zm14 0h8v22h-8z" fill="#142744"/>
+    <path d="M55 105h191l12 4m-203-2h191l22 4m-213-2h191l31 2m-222 0h192l39-2m-230 4h191l48-7m-239 9h191l57-12" fill="none" stroke="#f8f2e7" stroke-width=".75"/>
+    <path d="M246 104v13" stroke="#fff1d2" stroke-width="2"/>
+    <g fill="#263859" stroke="none">
+      <circle cx="258" cy="109" r="1.5"/><circle cx="268" cy="111" r="1.5"/><circle cx="277" cy="111" r="1.5"/><circle cx="286" cy="109" r="1.5"/><circle cx="295" cy="106" r="1.5"/><circle cx="304" cy="103" r="1.5"/>
+      <circle cx="65" cy="131" r="3.3"/><circle cx="78" cy="130" r="3.3"/><circle cx="91" cy="125" r="2.6"/>
+    </g>
+    <path d="M48 110h-8l-3 13m-12-6 3 2" fill="none" stroke="#a9c5ff" stroke-width="2"/>
+  </g>
+</svg>

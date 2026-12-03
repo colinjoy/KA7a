@@ -1,0 +1,67 @@
+TAKTKLAR · Quellen und Bildnachweise
+
+Was gehört zur Arbeit?
+Die Themenliste aus dem Projektauftrag bestimmt den Umfang. Der Bildungsplan dient der Einordnung. Ergänzend wurden die gedruckten Aufgaben des Schulblatts zur Rocksonganalyse berücksichtigt.
+
+Bildungsplan Baden-Württemberg · Gymnasium Musik · Klassen 7/8, Abschnitt 3.2
+Musik gestalten, hören, verstehen und reflektieren
+https://www.bildungsplaene-bw.de/%2CLde/DE_BW_BILDUNGSPLAENE_GEN2X_BPBW_ALLG_GYM_MUS%28V3.0%29
+
+Kunstmusik, Popularmusik und Konzertleben
+CUNY · Understanding Music, Abschnitt 9.3 Music and Categories
+Musikalische Traditionen und Überschneidungen der Kategorien
+https://pressbooks.cuny.edu/understandingmusicbmcc/chapter/9-putting-it-all-together/
+Philharmonie Luxembourg · Leitfaden für Neuankömmlinge und musikalisches Wörterbuch
+Konzertablauf, Applaus, Orchester und Dirigat
+https://www.philharmonie.lu/de/besuchen-sie-uns/ihr-erster-besuch
+https://www.philharmonie.lu/de/musikalisches-woerterbuch
+
+Band und Schlagzeug
+Yamaha · Musical Instrument Guide, Drum Kit und Electric Bass
+Aufbau, Spielweise, typische Klangmerkmale und Unterschiede
+https://www.yamaha.com/en/musical_instrument_guide/drums/mechanism/
+https://www.yamaha.com/en/musical_instrument_guide/electric_guitar/play/play005.html
+
+Songform und Riffs
+Robert Hutchinson · Music Theory for the 21st-Century Classroom, University of Puget Sound
+Abschnitt 12.1 Verse-Chorus Form und Abschnitt 14.7 Distinctive Bass Lines
+https://musictheory.pugetsound.edu/mt21c/VerseChorusForm.html
+https://musictheory.pugetsound.edu/mt21c/DistinctiveBassLines.html
+Columbia University · Jazz Glossary, Riff
+https://ccnmtl.columbia.edu/projects/jazzglossary/r/riff.html
+
+Body-Percussion
+Planet Schule · Jugendsinfonieorchester, Arbeitsblatt 4b, Das Schlagzeug II
+Körperklänge in einem rhythmischen Begleitmuster
+https://www.planet-schule.de/schwerpunkt/klassische-klaenge/jugendsinfonieorchester-unterricht-118.pdf
+
+Materialien und Lizenzen
+Die Lerntexte, Aufgaben, Lösungsvorschläge, grafischen Beispiele und SVG-Illustrationen wurden für Taktklar erstellt. Die erwähnten bekannten Songs dienen als Hinweise zum Weiterhören. Die Tonbeispiele enthalten keine Ausschnitte aus diesen Aufnahmen.
+Audio · Eigene Arrangements, aufgenommene Instrumente und Körperklänge. Die Beispiele 22 und 23 enthalten Klänge aus der lokal installierten Apple-Mediathek. Einzelbelege und Lizenzen stehen in audio/README.md und audio/STROMAUF.md.
+Schrift · Plus Jakarta Sans, SIL Open Font License 1.1, lokal über Fontsource. Siehe assets/FONT-LICENSE.txt und https://fontsource.org/fonts/plus-jakarta-sans
+Symbole · Lucide, Lizenztext in assets/ICONS-LICENSE.txt und https://lucide.dev/
+Die lokalen Lern- und Prüfungsaufgaben funktionieren ohne Internet.
+
+Abgleich für Klasse 7 im Schuljahr 2026/27
+Fachplan Musik V3.0 vom 21. Mai 2026, wirksam für Klasse 7 ab 1. August 2026
+https://bildungsplaene-bw.de/32504781
+Beispielcurricula des Landes · Musik · Gymnasium · Klassen 7/8
+https://www.bildungsplaene-bw.de/%2CLde_DE/32756071
+Die genaue Zuordnung, der Unterschied zwischen verbindlichen Kompetenzen und Unterrichtsvorschlägen sowie die Grenzen der Vorbereitung stehen in BILDUNGSPLAN.md.
+
+Schulblatt und externe Hörquelle · „Wir analysieren einen Rocksong“
+Die gedruckten Arbeitsaufträge geben fünf erste Einsätze bis 1:10 und 15 Formfelder für die gesamte Aufnahme vor.
+Passender Clip auf Deep Purple Official · „Smoke On The Water (Live from Montreux 2007)“ · 6:25
+https://www.youtube.com/watch?v=eu5lv2Umn3M
+Die Jahreszahl folgt dem Videotitel. Das Festival und der Archivproduzent führen die Band unter anderem 2006 und 2008, während 2007 in ihren Listen fehlt. Das genaue Aufnahmedatum dieses Clips bleibt offen. Der Bandshop führt außerdem „Live at Montreux 2006“ mit diesem Song. Die Quellen belegen keinen Ablauf der Einsätze oder Formteile.
+https://www.montreuxjazzfestival.com/en/artist/deep-purple/
+https://www.montreuxsounds.com/they-played-montreux-jazz-festival
+https://deeppurple.com/products/live-at-montreux-2006
+Die Hörarbeit am verlinkten Original erfordert Internet. Die übrigen Hörbeispiele werden lokal abgespielt.
+
+Ergänzendes Hörblatt · Seven Nation Army
+The White Stripes · Offizielles Musikvideo
+https://www.youtube.com/watch?v=0J2QdDbelmY
+Stage 5 Music · Hörleitfaden der Schule in New South Wales, mit Formzeiten und Hinweisen zum Drumset
+https://sites.google.com/education.nsw.gov.au/bhsstage5music/year-10/unit-rock-music-since-2000/indie-alternative-rock
+Die beiden Höraufträge verwenden dieselbe Methode wie das Schulblatt. Anzahl und Art der Abschnitte richten sich nach dieser Studioaufnahme. Die Zeitangaben sind Näherungen.

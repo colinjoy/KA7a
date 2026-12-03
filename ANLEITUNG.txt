@@ -1,0 +1,39 @@
+TAKTKLAR · Musik Klasse 7
+
+Loslegen
+1. Entpacke Taktklar.zip vollständig. Lass die Dateien und Ordner zusammen.
+2. Öffne index.html in einem aktuellen Browser. Stelle den Ton zunächst leise ein.
+3. Wähle „Lernen starten“ oder direkt ein Thema. Alle Klänge und PDFs liegen im Ordner. Für die mitgelieferten Hörbeispiele brauchst du weder Internet noch ein Konto. Die beiden zusätzlichen Videos öffnen sich im Internet.
+
+Deine erste Runde
+• Lies einen Lerntext. Probiere die Klangbeispiele, das Schlagzeug oder den Rhythmus aus.
+• Wechsle zu „Karteikarten“. Erkläre die Vorderseite laut, bevor du die Antwort ansiehst.
+• Wähle „Thema üben“. Beim Hörtraining musst du das Beispiel abspielen, bevor du prüfen kannst. Mit Tab und Eingabe erreichst du auch die nummerierten Schlagzeugtasten.
+• Bei freien Antworten zählt der Inhalt. Vergleiche deinen Text mit der Musterantwort und wähle „Noch nicht“, wenn eine wichtige Aussage fehlt.
+• Unter „Üben“ findest du deine Fehler und fällige Wiederholungen. Schaue morgen wieder vorbei. Nach richtigen Antworten wachsen die Abstände auf drei und dann sieben Tage.
+• Unter „Prüfung“ löst du 18 Aufgaben in etwa 35 Minuten ohne Hilfe. Die Auswertung folgt am Ende. Bleib bis dahin in der Runde. Das Ergebnis und die sicheren Themen siehst du beim Klick auf die Prozentanzeige.
+
+Hörwerkstatt
+• Öffne auf der Startseite „Stromauf · mit Lösung“. Höre zuerst bis 0:16 und ordne die fünf ersten Einsätze. Höre dann das ganze Stück. Fülle die 15 Felder und begründe zwei Übergänge. Die Zeitmarken helfen beim Nachhören.
+• Mit „Drei Höraufgaben“ kannst du beide Bandaufnahmen vergleichen und die Reihenfolge üben.
+• Bei „Deep Purple · zum Video“ arbeitest du mit der Livefassung aus der Schule. Höre bis 1:10 und danach die ganze Aufführung. Die Kontrolle zählt die Begriffe. Prüfe die Reihenfolge mit dem Video und den Ergebnissen aus dem Unterricht. „Stromauf“ hat einen eigenen Ablauf.
+
+• Öffne „Seven Nation Army“. Mit „Video laden“ startest du das Musikvideo online. Wenn du die Seite als Datei geöffnet hast oder der Player blockiert ist, nutze den Link zu YouTube. Prüfe die fünf Einsätze und die neun Formteile getrennt. Mit den Zeitmarken kannst du gezielt nachhören. Unter „Material“ findest du das Druckblatt und die Lösung.
+
+Auf Papier
+Öffne „Material“. Drucke die Aufgaben auf A4 in Originalgröße aus. Lass die Lösungen zunächst geschlossen. Klicke unter „Hörbeispiele“ auf die Nummer aus der Aufgabe. Die beiden Probeprüfungen dauern jeweils 50 Minuten und haben je 50 Punkte. Für Nr. 22 gibt es unter der Nummernliste einen Player mit Zeitleiste. Damit kannst du direkt zur gefragten Stelle springen.
+
+Spieltipps
+• Im Drumset kannst du auf die Zeichnung oder auf eine Taste darunter drücken.
+• Beim Mini-Song wandert der Rahmen mit der Musik durch die Abschnitte.
+• Bei Body-Percussion ändert ein Klick auf ein Feld den Klang. Der Regler bestimmt das Tempo in Schlägen pro Minute. Spiele erst langsam mit, dann schneller.
+• Wenn du ein Beispiel schlecht hörst, probiere Kopfhörer. Kleine Lautsprecher geben tiefe Basstöne oft nur schwach wieder.
+
+Speichern
+Deine Antworten werden im Browser als richtig oder falsch gespeichert. Die drei Hörpläne merken sich deine Auswahl getrennt. Freie Texte bleiben nur während der Runde sichtbar. Nutze immer dasselbe Gerät, denselben Browser und dieselbe Adresse. Im privaten Modus, beim Löschen von Browserdaten oder beim Verschieben des Ordners kann der Lernstand verloren gehen.
+
+Falls dein Browser lokale Dateien einschränkt, starte im entpackten Ordner einen lokalen Server mit Python 3. Öffne dazu im Terminal diesen Ordner, gib den folgenden Befehl ein und lasse das Terminal offen.
+
+python3 -m http.server 8000 --bind 127.0.0.1
+
+Öffne anschließend http://localhost:8000/ im Browser. Mit Strg+C im Terminal beendest du den Server. Auch dafür brauchst du kein Internet.

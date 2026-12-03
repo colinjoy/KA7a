@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="220" viewBox="0 0 320 220" role="img" aria-labelledby="bass-title">
+  <title id="bass-title">E-Bass</title>
+  <g transform="rotate(-32 160 110)" stroke="#15213d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#b9c9de">
+      <path d="M260 103V91h12v10m3-1V88h12v10m3 0V86h12v9m3 0V84h12v9"/>
+    </g>
+    <path d="M38 81c22-5 28 11 45 9 18-2 24-19 38-23 9-3 15 5 8 11-11 9-24 11-30 20-6 11 1 21 11 23 7 1 9 6 6 10-7 7-22 1-30 3-15 4-24 13-42 16-24 4-39-11-40-29-2-22 11-35 34-40Z" fill="#57d2b0"/>
+    <path d="M11 132c7 12 22 15 33 12 20-4 24-12 44-16" fill="none" stroke="#23776f" stroke-width="2"/>
+    <path d="M42 103c16-7 33-5 53-4-1 11 1 17 8 22-18-1-31 13-50 13-15-1-18-20-11-31Z" fill="#c6f4e3"/>
+    <path d="M80 99l164 4 11 4v15l-11-5-164 4Z" fill="#53415e"/>
+    <path d="M244 103c23-2 40-7 59-10 9-2 17 0 17 5 0 4-2 8-10 9-12 2-20 1-32 6-7 4-12 11-23 9l-11-5Z" fill="#edb879"/>
+    <path d="M88 100v20m10-20v20m11-20v19m12-18v18m13-18v18m14-17v17m15-17v16m17-16v16m19-15v14m21-14v14m24-13v14" fill="none" stroke="#d4cad4" stroke-width="1.2"/>
+    <path d="M35 100h11v24H35z" fill="#acbfd7"/>
+    <path d="M56 100h9v22h-9zm10 3h7v21h-7z" fill="#142744"/>
+    <path d="M39 104h205l21 6m-226-2h205l35-2m-240 6h205l50-10m-255 14h205l65-17" fill="none" stroke="#fff4e8" stroke-width="1"/>
+    <path d="M244 103v14" stroke="#fff1d2" stroke-width="2"/>
+    <g fill="#263859" stroke="none">
+      <circle cx="265" cy="110" r="2"/><circle cx="279" cy="106" r="2"/><circle cx="294" cy="102" r="2"/><circle cx="309" cy="99" r="2"/>
+      <circle cx="54" cy="133" r="4"/><circle cx="69" cy="130" r="3.5"/><circle cx="82" cy="125" r="3"/>
+    </g>
+    <path d="m22 112-5 6" stroke="#1b7a70" stroke-width="2"/>
+  </g>
+</svg>
