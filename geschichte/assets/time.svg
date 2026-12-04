@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="254" viewBox="0 0 920 254" role="img" aria-labelledby="title desc">
+  <title id="title">Fünf Epochen und vier Übergänge</title>
+  <desc id="desc">Ur- und Frühgeschichte, Altertum, Mittelalter, frühe Neuzeit und Moderne mit ungefähren Grenzen um 3000 vor Christus, 500, 1500 und 1800.</desc>
+  <rect width="920" height="254" fill="#faf6eb"/>
+  <g fill="#ae652f">
+    <path d="M49 59 80 16l31 43ZM106 59l25-32 25 32Z"/>
+    <path d="M222 59l43-48 43 48ZM290 59l29-33 29 33Z"/>
+    <path d="M414 59V19h10v9h10v-9h10v20h32V19h10v9h10v-9h10v40Z"/>
+    <path d="M598 47h87l-14 13h-61ZM640 8v35h-32ZM645 14v29h31Z"/>
+    <path d="M772 59V39l27-16v16l27-16v16h10V8h12v51Z"/>
+  </g>
+  <g font-family="Arial, sans-serif" text-anchor="middle" font-size="21" fill="#143c40">
+    <rect x="12" y="69" width="176" height="61" rx="8" fill="#e1cfb8"/>
+    <text x="100" y="94">Ur- und</text><text x="100" y="117">Frühgeschichte</text>
+    <rect x="192" y="69" width="176" height="61" rx="8" fill="#f3d38c"/>
+    <text x="280" y="107">Altertum</text>
+    <rect x="372" y="69" width="176" height="61" rx="8" fill="#a6cabc"/>
+    <text x="460" y="107">Mittelalter</text>
+    <rect x="552" y="69" width="176" height="61" rx="8" fill="#95bdca"/>
+    <text x="640" y="107">Frühe Neuzeit</text>
+    <rect x="732" y="69" width="176" height="61" rx="8" fill="#c4d4e1"/>
+    <text x="820" y="107">Moderne</text>
+    <path fill="#994921" d="M16 143H890v-6l17 8-17 8v-6H16Z"/>
+    <g fill="#143c40"><circle cx="190" cy="145" r="6"/><circle cx="370" cy="145" r="6"/><circle cx="550" cy="145" r="6"/><circle cx="730" cy="145" r="6"/></g>
+    <g font-size="19" font-weight="bold">
+      <text x="190" y="175">um 3000 v. Chr.</text><text x="370" y="175">um 500</text>
+      <text x="550" y="175">um 1500</text><text x="730" y="175">um 1800</text>
+    </g>
+    <g font-size="17">
+      <text x="190" y="199">Frühe Schrift</text><text x="370" y="199">476 · Westrom</text>
+      <text x="550" y="199">1492 · Karibikfahrt</text><text x="730" y="199">1789 · Revolution</text>
+      <text x="460" y="237">Europa und Mittelmeerraum · Übergänge fließend · Zeitabstände ohne Maßstab</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,160 @@
+.zum-pair-instructions,.zum-cross-prompt{margin-block:0 .55rem}
+.zum-game-status{
+ min-height:1.55em;
+ margin-block:.45rem;
+ color:var(--muted);
+ font-weight:700;
+}
+.zum-pair-board{
+ position:relative;
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:clamp(1.5rem,7vw,3rem);
+}
+.zum-pair-board > div{
+ display:grid;
+ grid-auto-rows:auto;
+ gap:clamp(.45rem,2vw,.75rem);
+}
+.zum-pair-links{
+ position:absolute;
+ inset:0;
+ width:100%;
+ height:100%;
+ pointer-events:none;
+}
+.zum-pair-links path{
+ fill:none;
+ stroke:var(--teal);
+ stroke-width:3;
+ stroke-linecap:round;
+}
+.zum-pair-links path:nth-child(2){stroke:#88592b}
+.zum-pair-links path:nth-child(3){stroke:#5a4785}
+.zum-pair-continue{margin-block-start:.75rem}
+.zum-pair-continue[hidden]{display:none}
+.zum-pair{
+ position:relative;
+ display:block;
+ min-width:0;
+ min-height:44px;
+ padding:.65rem;
+ border:1px solid var(--rule);
+ border-radius:12px;
+ background:white;
+ box-shadow:var(--shadow);
+ color:var(--ink);
+ overflow-wrap:anywhere;
+ white-space:pre-line;
+ font-size:clamp(.86rem,2.1vw,1rem);
+ text-align:start;
+}
+.zum-pair img{
+ display:block;
+ width:100%;
+ height:clamp(72px,19vw,125px);
+ object-fit:contain;
+}
+.zum-pair[aria-pressed=true],.zum-cross-clues button[aria-pressed=true]{
+ border-color:var(--teal);
+ background:var(--light);
+ box-shadow:inset 0 0 0 1px var(--teal);
+}
+.zum-pair.zum-pair-missed{
+ border-color:#a34436;
+ box-shadow:inset 0 0 0 1px #a34436;
+ background:#fff0eb;
+}
+.zum-pair[aria-disabled=true]{
+ padding-inline-end:1.55rem;
+ background:var(--sand);
+ cursor:default;
+}
+.zum-match-mark{
+ display:none;
+ position:absolute;
+ inset:.3rem .4rem auto auto;
+ color:var(--teal);
+}
+.zum-pair[aria-disabled=true] .zum-match-mark{display:inline}
+.zum-cross-prompt{color:var(--ink);font-weight:750}
+.zum-cross-scroll{
+ container-type:inline-size;
+ max-width:100%;
+ overflow:auto;
+ padding:.3rem;
+}
+.zum-cross-grid{
+ display:grid;
+ width:max-content;
+ grid-template-columns:repeat(var(--zum-columns),var(--zum-square));
+ grid-auto-rows:var(--zum-square);
+ gap:2px;
+ --zum-square:clamp(10px,calc(100cqw / var(--zum-columns) - 2px),40px);
+ margin:auto;
+}
+.zum-cross-cell{position:relative;min-height:0;min-width:0}
+.zum-cross-cell span{
+ position:absolute;
+ inset:1px auto auto 3px;
+ z-index:1;
+ pointer-events:none;
+ font-size:.62rem;
+ font-weight:800;
+ line-height:1.2;
+}
+.zum-cross-cell input{
+ display:block;min-height:0;line-height:1;
+ width:100%;
+ height:100%;
+ padding:6px 0 0;
+ border:1px solid #aeb8c3;
+ border-radius:4px;
+ background:white;
+ text-align:center;
+ font-weight:800;
+ font-size:1rem;
+}
+.zum-cross-cell input.zum-cross-active{background:#e4edff;border-color:#7994c8}
+.zum-cross-cell input:focus{position:relative;z-index:2;outline:2px solid #3551ae;outline-offset:-2px}
+.zum-cross-cell:focus-within span{z-index:3}
+.zum-cross-clues{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:1rem;
+ margin-block:1.25rem;
+}
+.zum-cross-clues ul{list-style:none;padding:0;margin:.45rem 0 0}
+.zum-cross-clues li + li{margin-top:.35rem}
+.zum-cross-clues button{
+ display:block;
+ width:100%;
+ padding:.45rem .65rem;
+ min-height:44px;
+ border:1px solid var(--rule);
+ border-radius:10px;
+ background:white;
+ text-align:start;
+ overflow-wrap:anywhere;
+}
+.zum-cross-check[aria-disabled=true]{opacity:.64;cursor:default}
+@media (max-width:540px){
+ .zum-cross-clues{grid-template-columns:1fr}
+}
+
+@container (max-width:540px){
+ .zum-cross-cell span{font-size:clamp(6px,1.9cqw,9px);top:0;left:1px}
+ .zum-cross-cell input{padding:3px 0 0;font-size:clamp(9px,3cqw,14px);border-radius:2px;min-width:0}
+}
+
+.zum-cross-score:empty{display:none}
+.zum-cross-score{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:.9rem}
+.zum-cross-score .cross-right{color:#11654a}
+.zum-cross-score .cross-wrong{color:#a12f20}
+.zum-cross-cell input[data-grade=right]{background:#b0efd4;border-color:#16845e}
+.zum-cross-cell input[data-grade=wrong]{background:#ffd5ce;border-color:#c24636}
+.zum-cross-cell input[data-grade=mixed]{
+ background:linear-gradient(135deg,#b0efd4 50%,#ffd5ce 50%);
+ border-color:#596779;
+}
+.zum-cross-cell input[data-grade].zum-cross-active{box-shadow:inset 0 0 0 1px #3551ae}

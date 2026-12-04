@@ -1,0 +1,110 @@
+.zum .panel:has(.zum-slot) {
+ overflow: visible;
+}
+.zum-body .zum-bank {
+ position: sticky;
+ top: 0;
+ z-index: 2;
+ display: block;
+ padding: 7px 9px 9px;
+ margin: 12px 0;
+ border: 1px solid #aacdc3;
+ border-radius: 12px;
+ background: #f4fcf9;
+ box-shadow: var(--shadow);
+}
+.zum-bank .zum-bank-label {
+ display: inline-block;
+ font-weight:700;
+ font-size:.88rem;
+ padding: 0 3px;
+ background: transparent;
+ cursor: default;
+}
+.zum-bank-tiles {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 5px;
+ padding: 4px 2px 2px;
+ max-height: 28vh;
+ min-height: 8px;
+ overflow-y: auto;
+}
+.zum-body .zum-tile,
+.zum-drag-ghost {
+ display: inline-block;
+ max-width: 100%;
+ padding: 4px 9px;
+ border: 1px solid #76ad9d;
+ border-radius: 8px;
+ background: var(--light);
+ color: #125c4c;
+ font-size: .9rem;
+ font-weight: 700;
+ line-height: 1.3;
+ overflow-wrap: anywhere;
+}
+.zum-body .zum-tile {
+ min-height: 32px;
+ display: inline-flex;
+ align-items: center;
+ cursor: grab;
+ touch-action: none;
+ user-select: none;
+ -webkit-user-select: none;
+}
+.zum-body .zum-slot {
+ display: inline-flex;
+ align-items: center;
+ justify-content: center;
+ vertical-align: middle;
+ min-width: 5.5ch;
+ min-height: 34px;
+ max-width: 100%;
+ border: 1px dashed #76ad9d;
+ border-radius: 9px;
+ background: #f4fcf9;
+ color: var(--ink);
+ line-height: 1.3;
+}
+.zum-slot:empty::after {
+ content: "…";
+ color: var(--muted);
+}
+.zum-slot .zum-tile {
+ border-color: transparent;
+}
+.zum-body [aria-pressed="true"],
+.zum-body .zum-drop-target {
+ box-shadow: inset 0 0 0 2px #4455cb;
+}
+.zum-body .zum-tile-moving {
+ visibility: hidden;
+}
+.zum-drag-ghost {
+ position: fixed;
+ top: 0;
+ left: 0;
+ z-index: 10;
+ display: inline-flex;
+ align-items: center;
+ min-height: 32px;
+ pointer-events: none;
+ box-shadow: 0 4px 12px #17233840;
+}
+@media (pointer: coarse) {
+ .zum-body .zum-slot,
+ .zum-body .zum-tile,
+ .zum-drag-ghost {
+  min-height: 40px;
+ }
+}
+
+@media (max-width:500px) {
+ .zum-bank-tiles{max-height:36dvh;gap:4px;padding-right:8px}
+ .zum-body .zum-tile,.zum-drag-ghost{min-height:34px;padding:4px 6px;font-size:.84rem}
+}
+@media (max-height:480px) {
+ .zum-bank-tiles{max-height:27dvh}
+ .zum-bank .zum-bank-label{font-size:.78rem}
+}

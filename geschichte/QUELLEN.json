@@ -1,0 +1,954 @@
+[
+  {
+    "id": "MET1",
+    "title": "Sitzstatue der Hatschepsut",
+    "url": "https://www.metmuseum.org/art/collection/search/544450",
+    "note": "The Metropolitan Museum of Art, New York · 29.3.2 · Theben, Deir el-Bahari/Asasif, ca. 1473–1458 v. Chr. Bemalter Kalkstein, Königstracht und Inschriften. Rogers Fund, 1929. Bild gemeinfrei (CC0). Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "A1",
+      "B1",
+      "C1",
+      "C2",
+      "E2",
+      "G3",
+      "G4",
+      "H2",
+      "P2.2"
+    ],
+    "curriculum": [
+      "3.1.2, 2.1, 2.2",
+      "3.1.1, 3.1.2, 2.5",
+      "3.1.2, 2.3, 2.4",
+      "3.1.3 (2), 2.2",
+      "3.1.3 (2), 2.3, 2.5",
+      "2.2, 2.3, 4"
+    ]
+  },
+  {
+    "id": "MET2",
+    "title": "Modell eines Kornspeichers mit Schreibern",
+    "url": "https://www.metmuseum.org/art/collection/search/545281",
+    "note": "The Metropolitan Museum of Art, New York · 20.3.11 · Theben, Grab des Meketre, um 1981–1975 v. Chr. Hölzerne Grabbeigabe. Ausgrabung 1920. Bild gemeinfrei (CC0). Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "A2",
+      "A3",
+      "A4",
+      "B1",
+      "C3",
+      "D3",
+      "D6",
+      "E3",
+      "F3",
+      "H1",
+      "H2",
+      "J1",
+      "J2",
+      "J3",
+      "J4",
+      "J5",
+      "J6",
+      "J7",
+      "P1.1",
+      "P1.2",
+      "P2.3"
+    ],
+    "curriculum": [
+      "3.1.2, 2.1, 2.2",
+      "3.1.1, 3.1.2, 2.5",
+      "3.1.2, 2.3, 2.4",
+      "3.1.3 (1), 2.1, 2.3",
+      "3.1.3 (2), 2.2",
+      "3.1.3 (2), 2.5",
+      "2.2, 2.3, 4",
+      "4"
+    ]
+  },
+  {
+    "id": "MET3",
+    "title": "Brief I des Heqanacht",
+    "url": "https://www.metmuseum.org/art/collection/search/545445",
+    "note": "The Metropolitan Museum of Art, New York · 22.3.516 · Theben, Grab des Meseh, ca. 1961–1917 v. Chr. Hieratisch auf Papyrus, Anweisungen zur Landpacht. Schreiber wohl Heqanacht selbst. Bild gemeinfrei (CC0). Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "H1",
+      "I1",
+      "P2.4"
+    ],
+    "curriculum": [
+      "2.2, 2.3, 4",
+      "2.2, 2.5, 4"
+    ]
+  },
+  {
+    "id": "MET4",
+    "title": "Sennedjem und Iineferti im Jenseits",
+    "url": "https://www.metmuseum.org/art/collection/search/548354",
+    "note": "The Metropolitan Museum of Art, New York · 30.4.2 · Charles K. Wilkinson, 1922, gemalte Kopie der Grabmalerei aus Deir el-Medina, TT 1, ca. 1300–1224 v. Chr. Bild gemeinfrei (CC0). Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "I2"
+    ],
+    "curriculum": [
+      "2.2, 2.5, 4"
+    ]
+  },
+  {
+    "id": "MET5",
+    "title": "Ernteszenen aus dem Grab des Menna",
+    "url": "https://www.metmuseum.org/art/collection/search/548574",
+    "note": "The Metropolitan Museum of Art, New York · 30.4.44 · Charles K. Wilkinson, gemalte Kopie des 20. Jh. nach einem thebanischen Grabgemälde, ca. 1396–1347 v. Chr. Bild gemeinfrei (CC0). Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "D",
+      "F"
+    ],
+    "curriculum": [
+      "3.1.3 (1), 2.1, 2.3",
+      "3.1.3 (2), 2.5"
+    ]
+  },
+  {
+    "id": "NIL",
+    "title": "Hymnus an die Nilflut",
+    "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/floodindex.html",
+    "note": "UCL, Digital Egypt. Anonym, Ägypten. Abschriften aus dem Neuen Reich, etwa 1550–1069 v. Chr. Entstehung umstritten. Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "A2",
+      "C3",
+      "D1",
+      "E5",
+      "H1",
+      "P1.3",
+      "P1.4"
+    ],
+    "curriculum": [
+      "3.1.2, 2.1, 2.2",
+      "3.1.2, 2.3, 2.4",
+      "3.1.3 (1), 2.1, 2.3",
+      "3.1.3 (2), 2.2",
+      "2.2, 2.3, 4"
+    ]
+  },
+  {
+    "id": "NILT",
+    "title": "Hymnus, Text und Übersetzung",
+    "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/floodtransl.html",
+    "note": "UCL, Digital Egypt, nach Helck 1972, vor allem Papyrus Chester Beatty V. Antiker Text gemeinfrei. Kurze eigene deutsche Übertragung nach dem Englischen, keine Übernahme der modernen Ausgabe. Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "P1.4"
+    ],
+    "curriculum": [
+      "3.1.2, 2.1, 2.2",
+      "3.1.2, 2.3, 2.4",
+      "3.1.3 (1), 2.1, 2.3",
+      "3.1.3 (2), 2.2"
+    ]
+  },
+  {
+    "id": "KARTE",
+    "title": "Ägypten und seine Fundorte",
+    "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/maps/index.html",
+    "note": "UCL, Digital Egypt. Geografische Orientierung. Die Lernkarten sind eigene, nicht maßstäbliche Skizzen. Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "D",
+      "G"
+    ],
+    "curriculum": [
+      "3.1.3 (1), 2.1, 2.3",
+      "3.1.3 (2), 2.3, 2.5"
+    ]
+  },
+  {
+    "id": "LES",
+    "title": "Fünf Schritte zum Verstehen",
+    "url": "https://lehrerfortbildung-bw.de/u_sprachlit/deutsch/gym/bp2004/fb1/01_ueberblick/005_kompu_glossar.pdf",
+    "note": "Lehrerfortbildung BW, Deutsch Gymnasium, Glossar S. 3. Älterer Methodenvorschlag, keine aktuelle Fachvorgabe. Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "I1",
+      "I2"
+    ],
+    "curriculum": [
+      "2.2, 2.5, 4"
+    ]
+  },
+  {
+    "id": "SCH",
+    "title": "Beschreibung einfacher Schaubilder",
+    "url": "https://lehrerfortbildung-bw.de/u_sprachlit/deutsch/bs/6bg/6bg1/1_beschreibung/7schaubilder/",
+    "note": "Lehrerfortbildung BW, Deutsch, 6BG. Fächerübergreifende Anregung zu Diagrammtypen und Schreibtraining. Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "H1",
+      "H2"
+    ],
+    "curriculum": [
+      "2.2, 2.3, 4"
+    ]
+  },
+  {
+    "id": "OP",
+    "title": "Operatoren der Klassenarbeit",
+    "url": "https://www.bildungsplaene-bw.de/,Lde/DE_BW_BILDUNGSPLAENE_GEN2X_BPBW_ALLG_GYM_G(V3.0)",
+    "note": "Wortlaut nach der fotografierten Prüfungsübersicht der Klasse 7a vom 27.11.2026. Vergleich mit dem Bildungsplan Gymnasium Geschichte, Kap. 4. Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "J1",
+      "J2",
+      "J3",
+      "J4",
+      "J5",
+      "J6",
+      "J7"
+    ],
+    "curriculum": [
+      "4"
+    ]
+  },
+  {
+    "id": "OA",
+    "title": "Open Access",
+    "url": "https://www.metmuseum.org/de/hubs/open-access",
+    "note": "The Metropolitan Museum of Art. Nutzung gemeinfreier Sammlungsbilder unter CC0. Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "curriculum": [
+      "3.1.2, 2.1, 2.2",
+      "3.1.1, 3.1.2, 2.5",
+      "3.1.2, 2.3, 2.4",
+      "3.1.3 (1), 2.1, 2.3",
+      "3.1.3 (2), 2.2",
+      "3.1.3 (2), 2.5",
+      "3.1.3 (2), 2.3, 2.5",
+      "2.2, 2.3, 4",
+      "2.2, 2.5, 4",
+      "4"
+    ]
+  },
+  {
+    "id": "ROM476",
+    "title": "Imperial Rome, S. 5",
+    "url": "https://www.britishmuseum.org/sites/default/files/2019-09/Visit_Imperial_Rome_KS2b.pdf#page=5",
+    "note": "British Museum. Zeitmarke 476. Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "B",
+      "P1.1"
+    ],
+    "curriculum": [
+      "3.1.1, 3.1.2, 2.5"
+    ]
+  },
+  {
+    "id": "COL1492",
+    "title": "Christopher Columbus: Man and Myth",
+    "url": "https://www.loc.gov/exhibits/1492/columbus.html",
+    "note": "Library of Congress. Karibikreise 1492. Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "B",
+      "P1.1"
+    ],
+    "curriculum": [
+      "3.1.1, 3.1.2, 2.5"
+    ]
+  },
+  {
+    "id": "PYRA",
+    "title": "Egypt in the Old Kingdom",
+    "url": "https://www.metmuseum.org/de/essays/egypt-in-the-old-kingdom-ca-2649-2150-b-c",
+    "note": "The Met, Heilbrunn Timeline of Art History. Königliche Grabanlagen. Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "G",
+      "P2.1"
+    ],
+    "curriculum": [
+      "3.1.3 (2), 2.3, 2.5"
+    ]
+  },
+  {
+    "id": "UHR",
+    "title": "Astronomische Tischuhr",
+    "url": "https://www.metmuseum.org/art/collection/search/193624",
+    "note": "The Metropolitan Museum of Art, New York, 17.190.747. Augsburg, zweites Viertel des 17. Jh. Vergoldetes Gehäuse. Foto gemeinfrei (CC0). Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "B"
+    ],
+    "curriculum": [
+      "3.1.1, 3.1.2, 2.5"
+    ]
+  },
+  {
+    "id": "BW1",
+    "title": "Bildungsplan Gymnasium Geschichte V3.0",
+    "url": "https://www.bildungsplaene-bw.de/,Lde/DE_BW_BILDUNGSPLAENE_GEN2X_BPBW_ALLG_GYM_G(V3.0)",
+    "note": "Kultusministerium Baden-Württemberg, Fassung 21.05.2026, Abruf 03.12.2026. §§ 2.1–2.5, 3.1.1–3.1.3, 4 und 5.1.1.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "A1",
+      "A3",
+      "A4",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "curriculum": [
+      "3.1.2, 2.1, 2.2",
+      "3.1.1, 3.1.2, 2.5",
+      "3.1.2, 2.3, 2.4"
+    ]
+  },
+  {
+    "id": "BW2",
+    "title": "Inkrafttreten des Bildungsplans Geschichte V3.0",
+    "url": "https://bildungsplaene-bw.de/,Lde/32504781",
+    "note": "Kultusministerium Baden-Württemberg, Eintrag 21.05.2026, Az. KM31-6510-1/25/16. Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "curriculum": [
+      "3.1.2, 2.1, 2.2",
+      "3.1.1, 3.1.2, 2.5",
+      "3.1.2, 2.3, 2.4",
+      "3.1.3 (1), 2.1, 2.3",
+      "3.1.3 (2), 2.2",
+      "3.1.3 (2), 2.5",
+      "3.1.3 (2), 2.3, 2.5",
+      "2.2, 2.3, 4",
+      "2.2, 2.5, 4",
+      "4"
+    ]
+  },
+  {
+    "id": "BW3",
+    "title": "FAQ zum aufwachsenden G9",
+    "url": "https://www.bildungsplaene-bw.de/,Lde/33092937",
+    "note": "Bildungsplanportal Baden-Württemberg. Jahrgänge und Umstellung auf G9, Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "curriculum": [
+      "3.1.2, 2.1, 2.2",
+      "3.1.1, 3.1.2, 2.5",
+      "3.1.2, 2.3, 2.4",
+      "3.1.3 (1), 2.1, 2.3",
+      "3.1.3 (2), 2.2",
+      "3.1.3 (2), 2.5",
+      "3.1.3 (2), 2.3, 2.5",
+      "2.2, 2.3, 4",
+      "2.2, 2.5, 4",
+      "4"
+    ]
+  },
+  {
+    "id": "BW4",
+    "title": "Beispielcurriculum Gymnasium Geschichte V3.0, Klassen 7–8",
+    "url": "https://www.bildungsplaene-bw.de/site/bildungsplan-rebrush2024/get/documents_E7927613/lsbw/Bildungsplaene/Beispielcurricula/V3.0/BC_ALLG_GYM_G(V3.0)/BC_ALLG-GYM_G(V3.0)_KL-07-08__2026_barr.pdf",
+    "note": "Zentrum für Schulqualität und Lehrerbildung Baden-Württemberg, 2026. S. 7 und 10–20 für Klasse 7. Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5"
+    ],
+    "curriculum": [
+      "3.1.2, 2.1, 2.2",
+      "3.1.1, 3.1.2, 2.5"
+    ]
+  },
+  {
+    "id": "LOC1",
+    "title": "Fotografie aus Kitty Hawk, 17. Dezember 1903",
+    "url": "https://www.loc.gov/resource/ppprs.00626",
+    "note": "Library of Congress, Prints & Photographs Division, LC-DIG-ppprs-00626. John T. Daniels löste die von Orville Wright eingerichtete Kamera aus. Original Glasnegativ, aufgenommen bei Kitty Hawk (North Carolina) beim Start. Katalogvermerk: keine bekannten Veröffentlichungsbeschränkungen. Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "A2"
+    ],
+    "curriculum": [
+      "3.1.2, 2.1, 2.2"
+    ]
+  },
+  {
+    "id": "LOC2",
+    "title": "1492: An Ongoing Voyage — Christopher Columbus",
+    "url": "https://www.loc.gov/exhibits/1492/columbus.html",
+    "note": "Library of Congress, Ausstellung mit historischen Dokumenten zur Reise und ihren Folgen. Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "B5"
+    ],
+    "curriculum": [
+      "3.1.1, 3.1.2, 2.5"
+    ]
+  },
+  {
+    "id": "ROM1",
+    "title": "Das Römische Reich — The Met Essay",
+    "url": "https://www.metmuseum.org/de/essays/the-roman-empire-27-b-c-393-a-d",
+    "note": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History. Ereignis von 476 und Fortbestand des Oströmischen Reichs. Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "B5"
+    ],
+    "curriculum": [
+      "3.1.1, 3.1.2, 2.5"
+    ]
+  },
+  {
+    "id": "KNEE",
+    "title": "Große Kniestatue der Hatschepsut",
+    "url": "https://www.metmuseum.org/art/collection/search/544448",
+    "note": "The Metropolitan Museum of Art, Rogers Fund 1930, Inv. 30.3.1, Granit, ca. 1473–1458 v. Chr., Theben/Deir el-Bahri. Tempelstatue im Kult des Amun. Katalogbild Public Domain (Met Open Access). Abruf 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "C2",
+      "C4",
+      "G3"
+    ],
+    "curriculum": [
+      "3.1.2, 2.3, 2.4",
+      "3.1.3 (2), 2.3, 2.5"
+    ]
+  },
+  {
+    "id": "EG1",
+    "title": "An Egyptian Bestiary, Abschnitt zum Niltal",
+    "url": "https://resources.metmuseum.org/resources/metpublications/pdf/An_Egyptian_Bestiary_The_Metropolitan_Museum_of_Art_Bulletin_v_52_no_4_Spring_1995.pdf#page=40",
+    "note": "The Metropolitan Museum of Art, Museumsbulletin 52/4, 1995. Darstellung zu Flut, Landwirtschaft und Bewässerungsbecken. Abgerufen am 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "D1",
+      "D2",
+      "D4"
+    ],
+    "curriculum": [
+      "3.1.3 (1), 2.1, 2.3"
+    ]
+  },
+  {
+    "id": "EG2",
+    "title": "Brief I des Heqanacht",
+    "url": "https://www.metmuseum.org/art/collection/search/545445",
+    "note": "The Metropolitan Museum of Art, 22.3.516. Hieratischer Papyrusbrief, ca. 1961–1917 v. Chr., gefunden im Grab des Meseh im Grabkomplex des Ipy, Theben/Deir el-Bahri. Die Museumserläuterung behandelt die Papyrusgruppe und die niedrige Flut. Objektfoto Public Domain. Abgerufen am 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "D2",
+      "D3",
+      "E2",
+      "E3"
+    ],
+    "curriculum": [
+      "3.1.3 (1), 2.1, 2.3",
+      "3.1.3 (2), 2.2"
+    ]
+  },
+  {
+    "id": "EG3",
+    "title": "Telling Time in Ancient Egypt",
+    "url": "https://www.metmuseum.org/fr/essays/telling-time-in-ancient-egypt",
+    "note": "The Metropolitan Museum of Art, Museumsessay zum Zivilkalender, den Jahreszeiten und der Kalenderabweichung. Abgerufen am 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "D4"
+    ],
+    "curriculum": [
+      "3.1.3 (1), 2.1, 2.3"
+    ]
+  },
+  {
+    "id": "EG4",
+    "title": "Grabkapelle des Menna in Theben (TT69)",
+    "url": "https://arce.org/project/tomb-menna-tt69-theban-necropolis/",
+    "note": "American Research Center in Egypt, Dokumentationsprojekt unter Leitung von Melinda Hartwig, 2007–2009. Grabmalereien eines Feldaufsehers aus der 18. Dynastie, Theben (Luxor). Fotografien im Originalnachweis. Abgerufen am 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "D5",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "curriculum": [
+      "3.1.3 (1), 2.1, 2.3",
+      "3.1.3 (2), 2.5"
+    ]
+  },
+  {
+    "id": "EG5",
+    "title": "Measuring Area in Ancient Egypt",
+    "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/weights/area.html",
+    "note": "University College London, Digital Egypt for Universities. Darstellung zu historisch belegten Flächeneinheiten. Abgerufen am 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "D5"
+    ],
+    "curriculum": [
+      "3.1.3 (1), 2.1, 2.3"
+    ]
+  },
+  {
+    "id": "EG6",
+    "title": "Rhind Mathematical Papyrus im Ausstellungsführer",
+    "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=73",
+    "note": "British Museum, EA10057–58, mathematischer Papyrus mit Aufgaben und Lösungsverfahren, laut Katalog ca. 1550 v. Chr., Theben. Nachweis durch den Ausstellungsführer von 2022. Abgerufen am 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "D5",
+      "E5"
+    ],
+    "curriculum": [
+      "3.1.3 (1), 2.1, 2.3",
+      "3.1.3 (2), 2.2"
+    ]
+  },
+  {
+    "id": "EG7",
+    "title": "Hieroglyphs: Unlocking Ancient Egypt, Ancient Handwriting",
+    "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=6",
+    "note": "British Museum, Ausstellungsführer von 2022. Entwicklung und Verwendung handschriftlicher Schriftformen. Abgerufen am 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "E1",
+      "E2"
+    ],
+    "curriculum": [
+      "3.1.3 (2), 2.2"
+    ]
+  },
+  {
+    "id": "EG8",
+    "title": "The Art of Ancient Egypt: A Resource for Educators",
+    "url": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_Ancient_Egypt_A_Resource_for_Educators.pdf",
+    "note": "Edith W. Watts, The Metropolitan Museum of Art, 1998. Lehrmaterial zu Gesellschaft, Schrift, Handwerk und Getreidespeicher. Abgerufen am 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "D3",
+      "D6",
+      "E1",
+      "E4",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "H",
+      "P2.3"
+    ],
+    "curriculum": [
+      "3.1.3 (1), 2.1, 2.3",
+      "3.1.3 (2), 2.2",
+      "3.1.3 (2), 2.5",
+      "2.2, 2.3, 4"
+    ]
+  },
+  {
+    "id": "EG9",
+    "title": "Papyrus in Ancient Egypt",
+    "url": "https://www.metmuseum.org/essays/papyrus-in-ancient-egypt",
+    "note": "Janice Kamrin, The Metropolitan Museum of Art, 2015. Museumsessay zu Papyrus, Schreibpraxis und überlieferten Dokumenttypen. Abgerufen am 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "curriculum": [
+      "3.1.3 (2), 2.2"
+    ]
+  },
+  {
+    "id": "EG10",
+    "title": "Stein von Rosette im Ausstellungsführer",
+    "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum_2.pdf#page=43",
+    "note": "British Museum, EA24. Erlass eines Priesterrats, Memphis, 196 v. Chr., in Rashid gefunden. Historischer Inschriftenträger aus Granodiorit. Nachweis im Ausstellungsführer von 2022, keine Abbildung übernommen. Abgerufen am 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "E2",
+      "E4"
+    ],
+    "curriculum": [
+      "3.1.3 (2), 2.2"
+    ]
+  },
+  {
+    "id": "EG11",
+    "title": "Schreibtafel eines Lernenden",
+    "url": "https://www.metmuseum.org/art/collection/search/545112",
+    "note": "The Metropolitan Museum of Art, 28.9.5. Gekalktes Holz und Tinte, um 2030 v. Chr., aus Ägypten, genauer Fundort unbekannt. Das Museum deutet die Hieroglyphen als Schreibübung. Objektfoto Public Domain. Abgerufen am 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "E3"
+    ],
+    "curriculum": [
+      "3.1.3 (2), 2.2"
+    ]
+  },
+  {
+    "id": "EG12",
+    "title": "Egypt in the Old Kingdom",
+    "url": "https://www.metmuseum.org/es/essays/egypt-in-the-old-kingdom-ca-2649-2150-b-c",
+    "note": "The Metropolitan Museum of Art. Museumsessay über Gesellschaft, den Wandel königlicher Macht und die Struktur und Entwicklung königlicher Grabanlagen. Abgerufen am 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "F1",
+      "F4",
+      "G5"
+    ],
+    "curriculum": [
+      "3.1.3 (2), 2.5",
+      "3.1.3 (2), 2.3, 2.5"
+    ]
+  },
+  {
+    "id": "EG13",
+    "title": "Grab des Khufukhaf I.",
+    "url": "https://egymonuments.gov.eg/monuments/tomb-of-khufukhaf-i/",
+    "note": "Ägyptisches Ministerium für Tourismus und Altertümer. Mastabagrab beim Pyramidenkomplex des Khufu, 4. Dynastie, Giza. Die Inschriften belegen den Wesirstitel, die Dekoration zeigt den Totenkult. Abgerufen am 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "F1",
+      "F2",
+      "G1",
+      "H",
+      "P2.3"
+    ],
+    "curriculum": [
+      "3.1.3 (2), 2.5",
+      "3.1.3 (2), 2.3, 2.5",
+      "2.2, 2.3, 4"
+    ]
+  },
+  {
+    "id": "EG14",
+    "title": "Kings and Queens of Egypt",
+    "url": "https://www.metmuseum.org/essays/kings-and-queens-of-egypt",
+    "note": "Susan Allen, The Metropolitan Museum of Art, 2004. Museumsessay zu Herrschaft, Maat, Nachfolge und königlichen Titeln. Abgerufen am 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "G1",
+      "G2",
+      "G4"
+    ],
+    "curriculum": [
+      "3.1.3 (2), 2.3, 2.5"
+    ]
+  },
+  {
+    "id": "EG15",
+    "title": "Die große Pyramide von Giza",
+    "url": "https://egymonuments.gov.eg/monuments/the-great-pyramid/",
+    "note": "Ägyptisches Ministerium für Tourismus und Altertümer. Bauwerk der 4. Dynastie, 26. Jh. v. Chr., Giza, königliches Grabmonument des Khufu. Abgerufen am 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "G1",
+      "G5"
+    ],
+    "curriculum": [
+      "3.1.3 (2), 2.3, 2.5"
+    ]
+  },
+  {
+    "id": "EG16",
+    "title": "Statue des Khafre",
+    "url": "https://egymonuments.gov.eg/collections/khafra-statue-2/",
+    "note": "Ägyptisches Ministerium für Tourismus und Altertümer, Ägyptisches Museum. Herrscherstatue, 4. Dynastie, ca. 2558–2532 v. Chr.; gefunden im Taltempel des Khafre, Giza. Keine Abbildung übernommen. Abgerufen am 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "G2",
+      "G4"
+    ],
+    "curriculum": [
+      "3.1.3 (2), 2.3, 2.5"
+    ]
+  },
+  {
+    "id": "EG17",
+    "title": "Hatshepsut: From Queen to Pharaoh",
+    "url": "https://www.metmuseum.org/exhibitions/listings/2006/hatshepsut",
+    "note": "The Metropolitan Museum of Art, Ausstellungsdokumentation 2006. Historische Einordnung von Hatschepsuts Regentschaft und gemeinsamer Herrschaft mit Thutmosis III. Abgerufen am 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "G3"
+    ],
+    "curriculum": [
+      "3.1.3 (2), 2.3, 2.5"
+    ]
+  },
+  {
+    "id": "EG18",
+    "title": "Pyramidenanlagen auf dem Giza-Plateau",
+    "url": "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/",
+    "note": "Ägyptisches Ministerium für Tourismus und Altertümer. Archäologische Standortübersicht der Pyramidenanlagen der 4. Dynastie einschließlich Tempeln, Verbindungswegen und Nebenanlagen. Abgerufen am 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "G5"
+    ],
+    "curriculum": [
+      "3.1.3 (2), 2.3, 2.5"
+    ]
+  },
+  {
+    "id": "EG19",
+    "title": "Abrechnung VII des Heqanacht",
+    "url": "https://www.metmuseum.org/art/collection/search/545451",
+    "note": "The Metropolitan Museum of Art, 22.3.522. Papyrus mit Getreide- und Flachslisten, ca. 1961–1917 v. Chr. Fundort Grab des Meseh, Theben/Deir el-Bahri. Objektfoto Public Domain. Abgerufen am 03.12.2026.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "D4",
+      "E3",
+      "E4"
+    ],
+    "curriculum": [
+      "3.1.3 (1), 2.1, 2.3",
+      "3.1.3 (2), 2.2"
+    ]
+  },
+  {
+    "id": "FILM1",
+    "title": "Das Alte Ägypten: Hochkultur am Nil",
+    "url": "https://www.zdf.de/video/explainer/funk-collection-funk-12024-766/funk-das-alte-aegypten-hochkultur-am-nil-102",
+    "provider": "MrWissen2go Geschichte · ZDF/funk",
+    "note": "Externes Lernvideo beim Anbieter. Rechte beim jeweiligen Urheber.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "H1",
+      "G1",
+      "G2",
+      "G5",
+      "G4",
+      "J6",
+      "J5",
+      "J4"
+    ],
+    "curriculum": [
+      "2.2, 2.3, 4",
+      "3.1.3 (2), 2.3, 2.5",
+      "4"
+    ]
+  },
+  {
+    "id": "FILM2",
+    "title": "Hatschepsut – Die Reformerin",
+    "url": "https://www.zdf.de/video/dokus/legendaere-pharaonen-100/legendaere-pharaonen--hatschepsut-die-reformerin-100",
+    "provider": "ZDFinfo",
+    "note": "Externes Lernvideo beim Anbieter. Rechte beim jeweiligen Urheber.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "G3",
+      "F4"
+    ],
+    "curriculum": [
+      "3.1.2, 2.3, 2.4",
+      "3.1.3 (2), 2.3, 2.5",
+      "3.1.3 (2), 2.5"
+    ]
+  },
+  {
+    "id": "FILM3",
+    "title": "Landwirtschaft am Nil im Alten Ägypten",
+    "url": "https://www.youtube.com/watch?v=Q0p3ddf3RJI",
+    "provider": "dokumentARfilm · YouTube · Ausschnitt",
+    "note": "Externes Lernvideo beim Anbieter. Rechte beim jeweiligen Urheber.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "D1",
+      "D2",
+      "D3",
+      "D6",
+      "D4",
+      "D5"
+    ],
+    "curriculum": [
+      "3.1.3 (1), 2.1, 2.3"
+    ]
+  },
+  {
+    "id": "FILM4",
+    "title": "Altes Ägypten",
+    "url": "https://studyflix.de/geschichte/altes-aegypten-6608",
+    "provider": "Studyflix",
+    "note": "Externes Lernvideo beim Anbieter. Rechte beim jeweiligen Urheber.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "D1",
+      "D2",
+      "F1",
+      "F2",
+      "F3",
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "G5"
+    ],
+    "curriculum": [
+      "3.1.3 (1), 2.1, 2.3",
+      "3.1.3 (2), 2.5",
+      "3.1.3 (2), 2.2",
+      "3.1.3 (2), 2.3, 2.5"
+    ]
+  },
+  {
+    "id": "FILM5",
+    "title": "Geschichtliche Quellen",
+    "url": "https://www.youtube.com/watch?v=OACjJ2opjmQ&t=43s",
+    "provider": "Mein Lernkanal · YouTube",
+    "note": "Externes Lernvideo beim Anbieter. Rechte beim jeweiligen Urheber.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "A1",
+      "A2",
+      "A3",
+      "A4"
+    ],
+    "curriculum": [
+      "3.1.2, 2.1, 2.2"
+    ]
+  },
+  {
+    "id": "FILM6",
+    "title": "Was sind historische Quellen?",
+    "url": "https://www.youtube.com/watch?v=DhEVnI39lDU",
+    "provider": "FlossenTV – ZeitReisen · YouTube",
+    "note": "Externes Lernvideo beim Anbieter. Rechte beim jeweiligen Urheber.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "A1",
+      "A2",
+      "A3",
+      "J3"
+    ],
+    "curriculum": [
+      "3.1.2, 2.1, 2.2",
+      "4"
+    ]
+  },
+  {
+    "id": "FILM7",
+    "title": "Grundbegriffe Geschichte: Zeitrechnung",
+    "url": "https://www.youtube.com/watch?v=BatYgYR8sY0",
+    "provider": "Mein Lernkanal · YouTube",
+    "note": "Externes Lernvideo beim Anbieter. Rechte beim jeweiligen Urheber.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "B1",
+      "B2",
+      "B3"
+    ],
+    "curriculum": [
+      "3.1.1, 3.1.2, 2.5"
+    ]
+  },
+  {
+    "id": "FILM8",
+    "title": "Grundbegriffe Geschichte: Die Epochen",
+    "url": "https://www.youtube.com/watch?v=q2sMwcggRaE&t=30s",
+    "provider": "Mein Lernkanal · YouTube",
+    "note": "Externes Lernvideo beim Anbieter. Rechte beim jeweiligen Urheber.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "B4",
+      "B5"
+    ],
+    "curriculum": [
+      "3.1.1, 3.1.2, 2.5"
+    ]
+  },
+  {
+    "id": "FILM9",
+    "title": "Zeitstrahl Geschichte",
+    "url": "https://studyflix.de/geschichte/zeitstrahl-geschichte-7922",
+    "provider": "Studyflix",
+    "note": "Externes Lernvideo beim Anbieter. Rechte beim jeweiligen Urheber.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "B4",
+      "B5"
+    ],
+    "curriculum": [
+      "3.1.1, 3.1.2, 2.5"
+    ]
+  },
+  {
+    "id": "FILM10",
+    "title": "Herrschaft und Gesellschaft im Alten Ägypten",
+    "url": "https://www.youtube.com/watch?v=byfbTYBa0rM",
+    "provider": "dokumentARfilm · YouTube · Filmausschnitt",
+    "note": "Externes Lernvideo beim Anbieter. Rechte beim jeweiligen Urheber.",
+    "accessed": "2026-12-03",
+    "locations": [
+      "F1",
+      "F2",
+      "G1",
+      "J1",
+      "J2",
+      "H2",
+      "F4",
+      "J7"
+    ],
+    "curriculum": [
+      "3.1.3 (2), 2.5",
+      "3.1.3 (2), 2.3, 2.5",
+      "4",
+      "2.2, 2.3, 4"
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 358" width="840" height="358">
+<rect width="840" height="358" fill="#f5e3bc"/><path d="M671 0Q605 110 672 158T623 358H840V0Z" fill="#bad2a3"/>
+<path d="M781 0Q748 150 711 168T716 358H840V0Z" fill="#94d4da"/>
+<path d="M313 158L589 215" stroke="#ae7134" stroke-width="25"/><path d="M313 158L589 215" stroke="#fbf0d1" stroke-width="16"/>
+<path d="M51 57H251V257H51Z" fill="#c49048"/><path d="M51 57H251L151 157Z" fill="#d8aa5f"/><path d="M51 257H251L151 157Z" fill="#f2cc84"/><path d="M51 57V257L151 157Z" fill="#f5d99e"/>
+<g stroke="#78512f" fill="#fffbec" stroke-width="5"><path d="M252 107h66v102h-66Z M560 168h100v88H560Z"/><path fill="none" d="M275 107v-41h57 M610 168v-54h43 M440 190v62 M660 217h56"/></g>
+<g font-family="Arial, sans-serif" font-size="21" text-anchor="middle" fill="#133c3f">
+<text x="150" y="34">Pyramide</text><text x="150" y="290">Königsgrab</text><text x="403" y="72">Totentempel</text><text x="403" y="98">Opfer für den König</text><text x="441" y="281">Aufweg</text><text x="441" y="308">verbindet die Tempel</text><text x="654" y="94">Taltempel</text><text x="733" y="289">Anlegestelle</text><text x="750" y="317">am Wasser</text></g></svg>

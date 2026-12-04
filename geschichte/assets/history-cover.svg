@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 354" fill="none" stroke="#152238" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+  <path id="spark" d="M0-22Q2-3 17 0Q2 3 0 22Q-3 3-17 0Q-2-3 0-22Z" fill="#fff8d7" stroke-width="3"/>
+  <path id="nemes" d="M-89 42Q-74 17-44 13Q0 3 44 13Q74 17 89 42Q109 75 110 114Q112 148 140 186L129 207Q111 228 81 232L69 262Q39 282 0 283Q-39 282-69 262L-81 232Q-111 228-129 207L-140 186Q-112 148-110 114Q-109 75-89 42Z"/>
+  <clipPath id="cloth"><use href="#nemes"/></clipPath>
+  <path id="wing-stripes" d="M-114 62Q-86 73-64 77L-60 92Q-88 85-119 77ZM-118 91Q-89 101-64 105L-60 121Q-90 116-121 106ZM-121 121Q-90 130-65 132L-61 148Q-92 145-126 136ZM-128 150Q-94 160-66 159L-61 176Q-95 176-136 165ZM-142 179Q-105 191-70 186L-62 202Q-100 211-145 195ZM-138 210Q-106 222-72 213L-64 230Q-109 244-139 227Z" fill="#2f579e" stroke-width="3"/>
+  <g id="eye">
+    <path d="M-52 108Q-33 96-12 106Q-10 108-12 111Q-32 106-48 114Q-52 115-52 108Z" fill="#152238" stroke-width="2"/>
+    <path d="M-49 124Q-35 111-15 124Q-32 138-49 124Z" fill="#fff8dc" stroke-width="3.5"/>
+    <circle cx="-31" cy="124" r="5.6" fill="#152238" stroke="none"/>
+    <circle cx="-29" cy="122" r="1.7" fill="#fff8dc" stroke="none"/>
+    <path d="M-15 124Q-35 110-49 123Q-55 129-62 126" stroke-width="4"/>
+  </g>
+</defs>
+
+<g stroke="#50bd9f" stroke-width="2.2">
+  <path d="M0 208Q94 248 175 208T340 180T560 184"/>
+  <path d="M0 222Q94 262 175 222T340 194T560 198"/>
+  <path d="M0 236Q94 276 175 236T340 208T560 212"/>
+  <path d="M0 250Q94 290 175 250T340 222T560 226"/>
+  <path d="M0 264Q94 304 175 264T340 236T560 240"/>
+</g>
+
+<g transform="translate(4 4)">
+  <path d="M16 260L88 158L151 242L99 269Z" fill="#ffce72"/>
+  <path d="M88 158L99 269L151 242Z" fill="#ef8e4a"/>
+  <path d="M33 237L95 244L134 222M48 216L93 221L120 202M63 195L91 197L105 182" stroke="#a45b40" stroke-width="2.5"/>
+  <path d="M119 202L155 153L206 237L158 251L133 246Z" fill="#ffe5a0"/>
+  <path d="M155 153L158 251L206 237Z" fill="#f3a64e"/>
+  <path d="M131 206L157 210L184 201M141 184L156 186L172 181" stroke="#a45b40" stroke-width="2.5"/>
+</g>
+
+<g transform="translate(9 -6)">
+  <path d="M445 272Q465 242 465 203L474 204Q478 243 463 275Z" fill="#f1a053"/>
+  <path d="M456 252l13 3m-8-17 12 3m-9-17 11 2" stroke-width="2.5"/>
+  <path d="M468 211Q464 190 424 184Q438 170 454 177Q463 180 468 188Q465 166 480 155Q492 161 483 185Q504 165 524 179Q506 181 488 197Q513 187 529 206Q507 202 483 207Q496 214 496 233Q480 218 468 211Z" fill="#4ab992"/>
+  <path d="M436 182Q458 185 468 201Q473 177 478 169M474 203Q492 182 511 178M481 202Q504 193 516 201" stroke="#176c62" stroke-width="2.5"/>
+  <path d="M414 282Q435 287 458 283M469 284h23" stroke="#297f71" stroke-width="3"/>
+</g>
+
+<g transform="translate(281 32) rotate(-8 0 142)">
+  <use href="#nemes" fill="#152238" stroke-width="6" transform="translate(8 8)"/>
+  <use href="#nemes" fill="#ffcb56"/>
+  <g clip-path="url(#cloth)">
+    <path d="M-103 61Q0 18 103 61L100 76Q0 32-100 76ZM-91 35Q0 0 91 35L97 48Q0 14-97 48Z" fill="#4266ad" stroke-width="3"/>
+    <use href="#wing-stripes"/>
+    <use href="#wing-stripes" transform="scale(-1 1)"/>
+    <path d="M82 88Q88 155 118 186L122 198Q108 216 85 220L70 258Q102 246 123 230L148 196Q112 142 108 83Z" fill="#192d59" opacity=".21" stroke="none"/>
+    <path d="M-98 80Q-103 114-111 141M-117 160l-8 17" stroke="#ffedad" stroke-width="5"/>
+  </g>
+  <use href="#nemes" stroke-width="4.5"/>
+
+  <path d="M-63 177Q-64 221-78 235L-67 263Q-38 282 0 283Q38 282 67 263L78 235Q64 221 63 177Z" fill="#eea948"/>
+  <path d="M-48 190Q-42 224 0 235Q44 225 48 190" fill="#d9773f" stroke="none"/>
+  <path d="M-78 235Q0 270 78 235L73 251Q0 290-73 251Z" fill="#4971bc"/>
+  <path d="M-58 242l4 15m15-9 4 16m17-12 3 17m17-15v17m17-19-2 17m19-20-4 16m19-20-4 16" stroke="#ffda77" stroke-width="4"/>
+
+  <path d="M-63 103Q-83 97-80 126Q-78 150-60 154L-52 138ZM63 103Q83 97 80 126Q78 150 60 154L52 138Z" fill="#f6ad4f"/>
+  <path d="M-73 116q10-2 11 16m135-16q-10-2-11 16" stroke="#a75034" stroke-width="2.8"/>
+
+  <path d="M-62 84Q-50 67 0 67Q50 67 62 84L62 136Q61 171 43 192Q22 218 0 219Q-22 218-43 192Q-61 171-62 136Z" fill="#ffc65b"/>
+  <path d="M31 84Q55 85 62 94V136Q61 171 43 192Q22 218 0 219Q28 200 39 171Q49 146 47 120Q45 101 31 84Z" fill="#eb9944" stroke="none"/>
+  <path d="M-49 92Q-55 109-54 119M-49 140Q-46 154-39 164" stroke="#ffec9d" stroke-width="5"/>
+  <path d="M-43 146l10 4m76-4-10 4" stroke="#e18642" stroke-width="3"/>
+  <use href="#eye"/>
+  <use href="#eye" transform="scale(-1 1)"/>
+  <path d="M-4 131Q-5 143-12 155Q-11 161-5 159Q0 164 5 159Q11 161 12 155" stroke-width="3"/>
+  <path d="M-20 177Q-9 169 0 174Q9 169 20 177Q12 186 0 187Q-12 186-20 177Z" fill="#ed9849" stroke-width="2.8"/>
+  <path d="M-19 177Q0 181 19 177" stroke-width="2.8"/>
+  <path d="M-8 198Q0 201 8 198" stroke="#bf683b" stroke-width="2.5"/>
+
+  <path d="M-14 208Q0 213 14 208L11 239Q12 252 25 256Q12 269-2 264Q-13 259-12 243Z" fill="#355da4"/>
+  <path d="M-11 219l23 1m-23 8 22 1m-22 8 21 1m-21 7 22 1m-20 7 24-1m-18 8 26-4" stroke="#ffce61" stroke-width="3.3"/>
+
+  <path d="M-85 67Q0 37 85 67L77 85Q0 59-77 85Z" fill="#ffcf59"/>
+  <path d="M-78 75Q0 50 78 75" stroke="#fff0b0" stroke-width="3"/>
+  <path d="M-14 69Q-5 58-7 48Q-20 45-18 34Q-15 25-8 31Q-8 20 1 19Q10 19 11 30Q18 25 21 34Q22 45 11 48Q12 64 1 77Z" fill="#4ab992" stroke-width="3.3"/>
+  <path d="M-7 48Q0 44 11 48Q12 64 1 77L-5 72Q3 59-7 48Z" fill="#ffcf59" stroke-width="2.5"/>
+  <path d="M-5 36Q1 32 7 36" stroke="#d6f8cd" stroke-width="3"/>
+</g>
+
+<use href="#spark" transform="translate(103 95)"/>
+<use href="#spark" transform="translate(438 119) scale(.8)"/>
+<use href="#spark" transform="translate(386 39) scale(.55)"/>
+<use href="#spark" transform="translate(130 295) scale(.57)"/>
+<g transform="translate(478 63) rotate(12)">
+  <circle r="19" fill="#ffae52"/>
+  <path d="M-10-6Q-7-12 1-12" stroke="#ffe8ab" stroke-width="3.5"/>
+  <path d="M0-30v-7m0 67v7m30-37h7m-67 0h-7" stroke-width="3"/>
+</g>
+<path d="M58 120l-13-7m11 25-16 1m114-83-8-13m290 261 6 13m9-23 14 7m46-158 15-6m-12 20 16 3" stroke-width="4.5"/>
+</svg>

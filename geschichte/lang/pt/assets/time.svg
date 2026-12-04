@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="254" viewBox="0 0 920 254" role="img" aria-labelledby="title desc">
+  <title id="title">Cinco épocas e quatro transições</title>
+  <desc id="desc">Pré-história e Proto-história, Idade Antiga, Idade Média, Idade Moderna e Idade Contemporânea, com limites aproximados em 3000 a. C., 500 d. C., 1500 d. C. e 1800 d. C.</desc>
+  <rect width="920" height="254" fill="#faf6eb"/>
+  <g fill="#ae652f">
+    <path d="M49 59 80 16l31 43ZM106 59l25-32 25 32Z"/>
+    <path d="M222 59l43-48 43 48ZM290 59l29-33 29 33Z"/>
+    <path d="M414 59V19h10v9h10v-9h10v20h32V19h10v9h10v-9h10v40Z"/>
+    <path d="M598 47h87l-14 13h-61ZM640 8v35h-32ZM645 14v29h31Z"/>
+    <path d="M772 59V39l27-16v16l27-16v16h10V8h12v51Z"/>
+  </g>
+  <g font-family="Arial, sans-serif" text-anchor="middle" font-size="21" fill="#143c40">
+    <rect x="12" y="69" width="176" height="61" rx="8" fill="#e1cfb8"/>
+    <text x="100" y="94">Pré-história e</text><text x="100" y="117">Proto-história</text>
+    <rect x="192" y="69" width="176" height="61" rx="8" fill="#f3d38c"/>
+    <text x="280" y="107">Idade Antiga</text>
+    <rect x="372" y="69" width="176" height="61" rx="8" fill="#a6cabc"/>
+    <text x="460" y="107">Idade Média</text>
+    <rect x="552" y="69" width="176" height="61" rx="8" fill="#95bdca"/>
+    <text x="640" y="107">Idade Moderna</text>
+    <rect x="732" y="69" width="176" height="61" rx="8" fill="#c4d4e1"/>
+    <text x="820" y="107">Idade Contemp.</text>
+    <path fill="#994921" d="M16 143H890v-6l17 8-17 8v-6H16Z"/>
+    <g fill="#143c40"><circle cx="190" cy="145" r="6"/><circle cx="370" cy="145" r="6"/><circle cx="550" cy="145" r="6"/><circle cx="730" cy="145" r="6"/></g>
+    <g font-size="19" font-weight="bold">
+      <text x="190" y="175">c. 3000 a. C.</text><text x="370" y="175">c. 500 d. C.</text>
+      <text x="550" y="175">c. 1500 d. C.</text><text x="730" y="175">c. 1800 d. C.</text>
+    </g>
+    <g font-size="17">
+      <text x="190" y="199">Primeira escrita</text><text x="370" y="199">476 · Roma Ocid.</text>
+      <text x="550" y="199">1492 · Caraíbas</text><text x="730" y="199">1789 · Revolução</text>
+      <text x="460" y="237">Europa e Mediterrâneo · Transições graduais · Linha do tempo sem escala</text>
+    </g>
+  </g>
+</svg>
