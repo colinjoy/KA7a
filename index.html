@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#faf8ef">
   <meta name="school-overview" content="1">
-  <title>Meine Klassenarbeiten</title>
+  <title>Klassenarbeiten 7a</title>
   <script>
     if (/^#(?:start|lernen|karten|ueben|rocksong|fortschritt|pruefung|runde|material)(?:[/?]|$)/.test(location.hash)) {
       location.replace("./musik/" + location.search + location.hash);
@@ -244,7 +244,7 @@
     </div>
   </header>
   <main class="shell">
-    <h1>Meine Klassenarbeiten</h1>
+    <h1>Klassenarbeiten 7a</h1>
     <ul class="exams" role="list"></ul>
     <noscript>Bitte aktiviere JavaScript, um deine Klassenarbeiten zu sehen.</noscript>
   </main>
@@ -252,15 +252,15 @@
     const exams = [{"subject": {"de": "Musik", "en": "Music", "pt": "Música"}, "number": 1, "date": "2026-12-07", "slug": "musik", "art": "assets/cover.svg"}, {"subject": {"de": "Geschichte", "en": "History", "pt": "História"}, "number": 1, "date": "2026-12-11", "slug": "geschichte", "art": "assets/history-cover.svg"}];
     const translations = {
       de: {
-        title: "Meine Klassenarbeiten", language: "Sprache", locale: "de-DE",
+        title: "Klassenarbeiten 7a", language: "Sprache", locale: "de-DE",
         examTitle: (subject, number) => `Klassenarbeit ${subject} #${number}`,
       },
       en: {
-        title: "My exams", language: "Language", locale: "en-GB",
+        title: "Class 7a exams", language: "Language", locale: "en-GB",
         examTitle: (subject, number) => `${subject} exam #${number}`,
       },
       pt: {
-        title: "Os meus testes", language: "Idioma", locale: "pt-PT",
+        title: "Testes da turma 7a", language: "Idioma", locale: "pt-PT",
         examTitle: (subject, number) => `Teste de ${subject} #${number}`,
       },
     };

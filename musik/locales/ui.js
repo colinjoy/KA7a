@@ -1,6 +1,6 @@
 // Keys are the German text as rendered. A pair contains English and European Portuguese.
 const uiText = {
-'Taktklar · Musik Klasse 7':['Taktklar · Year 7 music','Taktklar · Música do 7.º ano'],
+'Musik #1':['Music #1','Música #1'],
 'Sprache':['Language','Idioma'],
 'Hauptmenü':['Main menu','Menu principal'],
 'Übersicht':['Home','Início'],

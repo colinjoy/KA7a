@@ -103,7 +103,9 @@ function render(){
  main.dataset.page = r;
  if(r==='zum')mountZum(arg,mode);
  updatePlanProgress();
- document.title=(main.querySelector('h1')?.innerText||tr("Geschichte", "History", "História"))+tr(" · Geschichtstrainer", " · History Trainer", " · Aprende História");
+ const examTitle = document.querySelector('.brand').textContent;
+ const sectionTitle = main.querySelector('h1')?.innerText;
+ document.title = r === 'start' || !sectionTitle ? examTitle : sectionTitle + ' · ' + examTitle;
  main.focus({preventScroll:true});window.scrollTo(0,0);
  if(r==='quellen'&&arg)document.getElementById('src-'+arg)?.scrollIntoView();
 }

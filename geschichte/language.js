@@ -33,7 +33,7 @@ picker.addEventListener('change', () => {
   else location.replace(url);
 });
 document.querySelector('.skip').textContent = tr('Zum Inhalt', 'Skip to content', 'Saltar para o conteúdo');
-document.querySelector('.brand').textContent = tr('Geschichtstrainer', 'History Trainer', 'Aprende História');
+document.querySelector('.brand').textContent = tr('Geschichte #1', 'History #1', 'História #1');
 document.querySelector('footer span').textContent = tr('Geschichte · Klasse 7a', 'History · Class 7a', 'História · Turma 7.º A');
 document.querySelector('footer [href="#druck"]').textContent = tr('PDFs zum Drucken', 'Print PDFs (German)', 'PDF para imprimir (alemão)');
 document.querySelector('dialog .close').setAttribute('aria-label', tr('Schließen', 'Close', 'Fechar'));

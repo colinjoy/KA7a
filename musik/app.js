@@ -44,7 +44,7 @@ function notice(msg){
 const nav=[['start','house','Übersicht'],['lernen','book-open','Lernen'],['ueben','dumbbell','Üben'],['pruefung','clipboard-check','Prüfung'],['material','files','Material']]
 function header(){
   const section=route==='runde'?(session?.exam?'pruefung':'ueben'):['karten','rocksong'].includes(route)?'lernen':route
-  $('header').innerHTML=`<div class="bar"><a class="brand" href="#start"><img src="assets/logo.svg" alt="">Taktklar</a><nav aria-label="Hauptmenü">${nav.map(([url,i,label])=>`<a href="#${url}" ${section===url?'aria-current="page"':''}>${icon(i)}${label}</a>`).join('')}</nav>
+  $('header').innerHTML=`<div class="bar"><a class="brand" href="#start"><img src="assets/logo.svg" alt="">Musik #1</a><nav aria-label="Hauptmenü">${nav.map(([url,i,label])=>`<a href="#${url}" ${section===url?'aria-current="page"':''}>${icon(i)}${label}</a>`).join('')}</nav>
   ${languageSelector()}<a class="progress" href="#fortschritt" aria-label="Lernfortschritt ${percent(all)} Prozent"><span class="ring" style="--p:${percent(all)}%"></span>${percent(all)} %</a></div>`
 }
 function view(html,reset=true){

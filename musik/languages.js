@@ -65,7 +65,7 @@ function setLanguage(lang){
   if(!languages.includes(lang))return
   language=lang
   document.documentElement.lang=lang
-  document.title=translate('Taktklar · Musik Klasse 7')
+  document.title=translate('Musik #1')
   localizeNode(document.body)
   const badge=document.querySelector('.language span')
   if(badge)badge.textContent=lang.slice(0,2).toUpperCase()
