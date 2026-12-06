@@ -79,10 +79,13 @@ function kit(quiz=false){
 const bodyName=n=>n?sounds[n-1]:'Pause'
 let bpm=84, beats=[17,0,16,18,17,0,16,19]
 function rhythm(){
-  return `<div class="rhythm"><h2>Dein Rhythmus</h2><p>Ändere die Schläge und spiele mit. „&amp;“ bedeutet „und“. Eine Pause ist still.</p>
+  return `<div class="actions">${[16,19,18,17].map(n=>play(n,bodyName(n))).join('')}</div>
+  <p>Klatschen klingt hell und breit, Schnipsen kurz und hoch. Beim Patschen klingt die Hand auf der Hose dumpfer. Beim Stampfen hörst du einen tiefen Stoß.</p>
+  <div class="rhythm"><h2>Dein Rhythmus</h2><p>Ändere die Schläge und spiele mit. „&amp;“ bedeutet „und“. Eine Pause ist still.</p>
   <div class="beats">${beats.map((n,i)=>`<button data-act="beat:${i}"><b>${i%2?'&amp;':i/2+1}</b>${bodyName(n)}</button>`).join('')}</div>
   <div class="actions">${btn(icon('play')+'Abspielen','loop','primary')}<label>Tempo <output>${bpm}</output> BPM <input aria-label="Tempo in Schlägen pro Minute" type="range" min="50" max="140" value="${bpm}"></label></div></div>`
 }
+const playPattern=i=>btn(icon('play')+'Takt anhören','pattern:'+i,'listen')
 function listeningPrompt(audio){
   if(audio===22||audio===23)return longPlayer(audio)
   if(!audio)return ''
@@ -207,7 +210,7 @@ function next(){
     match:()=>q.pairs.map(([name],i)=>`<label class="pair">${name}<select aria-label="${name}"><option value="">Auswählen …</option>${s.options.map(x=>`<option value="${esc(x)}">${x}</option>`).join('')}</select></label>`).join(''),
     kit:()=>kit(true),
     order:()=>'<p>Wähle die Teile der Reihe nach aus.</p><div id="builder"></div>',
-    pattern:()=>play(0,'Takt anhören')+'<p>Wähle die Klänge in der gehörten Reihenfolge aus.</p><div id="builder"></div>'
+    pattern:()=>playPattern(s.results.length)+'<p>Wähle die Klänge in der gehörten Reihenfolge aus.</p><div id="builder"></div>'
   }
   view(`<article class="round"><div class="row"><b>${s.exam?'Probeprüfung':s.name}</b><small>Aufgabe ${s.results.length+1} von ${s.qs.length}</small></div>
     <div class="meter"><i style="width:${s.results.length/s.qs.length*100}%"></i></div>
@@ -279,7 +282,7 @@ function feedback(ok){
   record(q,ok);session.results.push(ok)
   header()
   $('#feedback').innerHTML=`<aside class="${ok?'right':'wrong'}"><b>${ok?'Richtig!':'Noch nicht ganz'}</b>
-  ${q.type!=='open'&&!ok?'<strong><span>Richtig wäre</span> '+readable(q,solution(q))+'</strong>':''}${q.why}</aside>`
+  ${q.type!=='open'&&!ok?'<strong><span>Richtig wäre</span> '+readable(q,solution(q))+'</strong>':''}${q.why}</aside>${q.type==='pattern'?playPattern(session.results.length-1):''}`
   $('#submit').innerHTML=btn(current()?'Weiter':'Auswertung','next','primary')
   focusSubmit()
 }
@@ -304,7 +307,7 @@ function summary(){
   <div class="actions">${n<s.qs.length?btn('Fehler üben','retry','primary'):''}${btn('Noch einmal','again')}${link('Mein Fortschritt','fortschritt')}</div>
   <h2>Auswertung</h2>${s.qs.map((q,i)=>`<details><summary>${s.results[i]?'✓ Richtig':'× Wiederholen'} · ${q.ask}</summary>
   <p><span>Deine Antwort:</span> <span ${q.type==='open'?'translate="no"':''}>${readable(q,s.answers[i])}</span></p>${q.type==='open'?'':'<strong><span>Lösung:</span> '+readable(q,solution(q))+'</strong>'}<p>${q.why}</p>
-  ${listeningPrompt(q.audio)}${link('Zum Lerntext','lernen/'+q.t,'plain')}</details>`).join('')}</article>`)
+  ${q.type==='pattern'?playPattern(i):listeningPrompt(q.audio)}${link('Zum Lerntext','lernen/'+q.t,'plain')}</details>`).join('')}</article>`)
 }
 
 const clips=sounds.map((_,i)=>{
@@ -324,7 +327,11 @@ song.ontimeupdate=()=>{
   if($('#now').textContent!==translate(sections[index]))$('#now').textContent=sections[index]
 }
 let playing, timer, player, originalButton, generation=0
+// A hit may ring out across the next beat, including a repeat of the same sound.
+const soundingHits=new Set()
 function stop(except){
+  for(const hit of soundingHits){hit.onended=null;hit.pause();hit.currentTime=0}
+  soundingHits.clear()
   document.querySelectorAll('audio.recording').forEach(a=>{if(a!==except)a.pause()})
   generation++
   clearTimeout(timer)
@@ -334,35 +341,43 @@ function stop(except){
   if(player){player.replaceChildren(...originalButton);player.classList.remove('active');player=null}
   $('.beats .active')?.classList.remove('active')
 }
-function sound(n,cb){
-  const a=n==='form'?song:clips[n-1],token=generation
-  playing=a;a.currentTime=0
-  a.onended=cb||null
+function sound(n,cb,pattern=false){
+  const clip=n==='form'?song:clips[n-1],token=generation
+  const a=soundingHits.has(clip)?clip.cloneNode():clip
+  if(pattern){
+    soundingHits.add(a)
+    a.onended=()=>{soundingHits.delete(a);cb()}
+  }else{
+    playing=a
+    a.onended=cb||null
+  }
+  a.currentTime=0
   a.play().then(()=>{
     if(generation===token && $('#submit') && !session.locked){session.heard.add(n);enable()}
   }).catch(err=>{
     if(err.name!=='AbortError'&&generation===token){stop();notice('Ton nicht verfügbar. Prüfe die lokalen Audiodateien und die Browserfreigabe.')}
   })
 }
-function listen(el,n,loop=false){
+function listen(el,n,notes){
   const same=player===el
   stop()
   if(same)return
   player=el;originalButton=Array.from(el.childNodes)
   el.innerHTML=icon('square')+'Stopp';el.classList.add('active')
   if(n)return sound(n,stop)
-  let i=0
-  const notes=loop?beats:current().items
+  let i=0,finished=false
+  const loop=notes===beats
+  const finish=()=>{if(finished && !soundingHits.size)stop()}
   function tick(){
     if(i===notes.length){
-      if(!loop)return stop()
+      if(!loop){finished=true;return finish()}
       i=0
     }
     if(loop){
       $('.beats .active')?.classList.remove('active')
       $('.beats').children[i].classList.add('active')
     }
-    if(notes[i])sound(notes[i])
+    if(notes[i])sound(notes[i],finish,true)
     i++
     timer=setTimeout(tick,loop?30000/bpm:notes.length===8?375:700)
   }
@@ -419,7 +434,8 @@ document.addEventListener('click',e=>{
     }
     case 'form':listen(el,'form');break
     case 'play':listen(el,i);break
-    case 'loop':listen(el,0,true);break
+    case 'loop':listen(el,0,beats);break
+    case 'pattern':listen(el,0,s.qs[i].items);break
     case 'beat':
       beats[i]=({0:17,17:16,16:18,18:19,19:0})[beats[i]]
       el.lastChild.replaceWith(bodyName(beats[i]));break

@@ -14,7 +14,7 @@ Die Offline-Fassung verwendet Stereo-WAV mit 44,1 kHz und 16 Bit. Die Webfassung
 | 08 | Hohes Hängetom |
 | 09 | Tiefes Standtom |
 | 10 | Crashbecken |
-| 11 | Ridebecken |
+| 11 | Ridebecken · Schlag auf die Kuppe |
 | 12 | E-Gitarrenriff, dreimal gleich gespielt |
 | 13 | E-Gitarrensolo mit wechselnder Melodie |
 | 14 | E-Gitarre, E-Bass und Drumset |
@@ -37,11 +37,10 @@ Die Offline-Fassung verwendet Stereo-WAV mit 44,1 kHz und 16 Bit. Die Webfassung
 - **01, 12–14, 21 und form.wav** verwenden das FreePats-Instrument FSBS Electric Guitar Distorted #2 (2022-09-11). Die Töne stammen von einer Fender-E-Gitarre, aufgenommen am Stegtonabnehmer und durch einen Verstärker und Effekte bearbeitet. [FreePats · CC0](https://freepats.zenvoid.org/ElectricGuitar/distorted-electric-guitar.html)
 - **02, 14, 15, 21 und form.wav** verwenden den Finger Bass YR (2019-09-30). Andrea Biasior nahm die Töne auf einem Yamaha-RBX-E-Bass auf. [FreePats · CC0](https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html)
 - **03, 15 und form.wav** verwenden Upright Piano KW (2022-02-21), ein von Gonzalo und Roberto in Stereo aufgenommenes akustisches Kawai-Klavier. [FreePats · CC0](https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html)
-- **04–11, 14, 21 und form.wav** verwenden Big Rusty Drums von Karoryfer Samples, ein akustisches Schlagzeug aus den 1980er-Jahren. Die WAV-Ausgabe von Audizer kombiniert die Nahmikrofone mit den Overheads. Der Groove nutzt drei Anschlagstärken, das kurze Tom-Fill am Ende wechselt vom Hängetom zum Standtom. Die Einzelklänge verwenden je einen kräftigen Schlag. [Karoryfer Samples](https://shop.karoryfer.com/pages/free-big-rusty-drums) · [Audizer · CC0](https://audizer.com/free-drum-kits/big-rusty/)
-- **16** nutzt einen einzelnen Schlag aus „Solo Clap“ von OwlStorm (Ashe Kirk). [Freesound · CC0](https://freesound.org/people/OwlStorm/sounds/151219/)
-- **17** nutzt „Stomp Soft“ von brettrader. [Freesound · CC0](https://freesound.org/people/brettrader/sounds/683044/)
-- **18** nutzt „Thigh Slap Percussion – Hard (One-shot)“ von Pipira_Piraco. [Freesound · CC0](https://freesound.org/people/Pipira_Piraco/sounds/860388/)
-- **19** nutzt „Adult Fingersnap“ von Sadiquecat. [Freesound · CC0](https://freesound.org/people/Sadiquecat/sounds/801965/)
+- **04, 14, 21 und form.wav** verwenden Big Rusty Drums von Karoryfer Samples, ein akustisches Schlagzeug aus den 1980er-Jahren. Die WAV-Ausgabe von Audizer kombiniert die Nahmikrofone mit den Overheads. Der Groove nutzt drei Anschlagstärken, das kurze Tom-Fill am Ende wechselt vom Hängetom zum Standtom. [Karoryfer Samples](https://shop.karoryfer.com/pages/free-big-rusty-drums) · [Audizer · CC0](https://audizer.com/free-drum-kits/big-rusty/)
+- **05–11** · Drum samples provided by DrumGizmo.org. [DRSKit](https://drumgizmo.org/wiki/doku.php?id=kits:drskit) von Lars Muldjord und Bent Bisballe Nyeng, Instrumente von Jes Eiler (DRSDrums), SFZ-Fassung von kinwie, [Stereo-Mix von Audizer](https://audizer.com/free-drum-kits/drs-kit/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Einzelne Schläge ausgewählt, Anfang und Ausklang geschnitten, Frequenzgang und Pegel angepasst und für die Website als MP3 kodiert. Die geschlossene Hi-Hat wird mit der Stockspitze gespielt. Beim Ride ist die Kuppe zu hören.
+- **16, 17 und 19** · [Body Percussion, sfzinstruments · CC0](https://github.com/sfzinstruments/body_percussion/tree/4ac9d8966679c648b62fa10a188179e186b97f24). Stereoaufnahmen mit 24 Bit und 44,1 kHz. Beim Klatschen erklingen zwei verschiedene Aufnahmen um 9 ms versetzt. Die zweite, hellere Aufnahme ist leiser. Stampfen und Fingerschnipsen sind vollständige Einzelaufnahmen mit abgesenktem Tieftonrumpeln.
+- **18** · Ein Schlag auf ein Jeansbein aus „pat_down_jeans_legs.wav“ von daboy291. [Freesound · CC0](https://freesound.org/people/daboy291/sounds/138079/). Ausschnitt aus der MP3-Vorschau mit dem Rascheln des Stoffes. Der kurze, trockene Schlag wurde im Bass bereinigt und mit einem Stereo-Nachhall ergänzt. Die Faltung verwendet dafür nur den Ausklang einer Klatschaufnahme aus der oben genannten Bibliothek, ohne deren Anschlag.
 - **20** verwendet GeneralUser GS 2.0.3 von S. Christian Collins. Die SoundFont-Lizenz gestattet Musikproduktion und Verwendung in Softwareprojekten. Der Autor erläutert in seiner Lizenz die Herkunft der enthaltenen Samples. [Projektseite von GeneralUser GS](https://www.schristiancollins.com/generaluser) · [Lizenztext v2.0](GENERALUSER-LICENSE.txt)
 - Das Rendering verwendet TinySoundFont von Bernhard Schelling. [TinySoundFont · MIT](https://github.com/schellingb/TinySoundFont/blob/a3621a19c6504885cd9583e6e26c35bc954fc8ec/LICENSE)
 
@@ -55,7 +54,7 @@ curl -fLS https://raw.githubusercontent.com/schellingb/TinySoundFont/a3621a19c65
 cc -std=c99 -O2 -I "$audio_work" audio/render.c -o "$audio_work/render" -lm
 ```
 
-### Hörbeispiele 01–15
+### Hörbeispiele 01–04 und 12–15
 
 Der Generator verwendet NumPy und die entpackten SF2- und WAV-Quellen. Er kombiniert die einzelnen Instrumentalspuren, schneidet die Anschläge am Anfang und gleicht die Pegel ab.
 
@@ -76,13 +75,18 @@ python3 -B audio/generate_recorded.py "$audio_work/render" \
   "$audio_work/Big Rusty - Audizer Free Drum Kit"
 ```
 
-### Hörbeispiele 16–19
+### Einzelklänge 05–11 und 16–19
+
+Für alle elf Einzelklänge genügen NumPy, FFmpeg und die folgenden Aufnahmen. Bei den Körperklängen bleibt der natürliche Ausklang erhalten, auch wenn der nächste Schlag bereits beginnt. Die Tonhöhe bleibt unverändert. Die Körperklänge werden ohne Dynamikkompressor wiedergegeben.
 
 ```sh
-for sample in 151/151219_140737 683/683044_6959927 860/860388_17701107 801/801965_5287430; do
-  curl -fLS "https://cdn.freesound.org/previews/$sample-hq.mp3" -o "$audio_work/${sample##*/}.mp3"
-done
-python3 -B audio/generate.py "$audio_work"
+curl -fLS https://audizer.com/sample-packs/drs-kit-wav.zip -o "$audio_work/drs.zip"
+bsdtar -xf "$audio_work/drs.zip" -C "$audio_work"
+curl -fLS https://codeload.github.com/sfzinstruments/body_percussion/zip/4ac9d8966679c648b62fa10a188179e186b97f24 -o "$audio_work/body.zip"
+bsdtar -xf "$audio_work/body.zip" -C "$audio_work"
+curl -fLS https://cdn.freesound.org/previews/138/138079_1839281-hq.mp3 -o "$audio_work/138079_1839281.mp3"
+python3 -B audio/generate_hits.py "$audio_work"
+npm run encode
 ```
 
 ### Hörbeispiel 20

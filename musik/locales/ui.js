@@ -23,6 +23,7 @@ const uiText = {
 'Wähle ein Teil aus, um seinen Klang zu hören.':['Choose a part of the kit to hear it.','Escolhe uma peça da bateria para ouvires o seu som.'],
 'Schlagzeug mit sieben nummerierten Bereichen':['Drum kit with seven numbered parts','Bateria com sete peças numeradas'],
 'Pause':['Rest','Pausa'],
+'Klatschen klingt hell und breit, Schnipsen kurz und hoch. Beim Patschen klingt die Hand auf der Hose dumpfer. Beim Stampfen hörst du einen tiefen Stoß.':['A clap makes a bright burst, and a snap makes a short, high click. Patting your thigh through your trousers sounds muffled. A stomp makes a deep thud.','Uma palma faz um som vivo e aberto, e um estalido dos dedos é breve e agudo. Uma palmada na coxa por cima das calças soa mais abafada. Uma batida do pé no chão faz um som grave.'],
 'Dein Rhythmus':['Your rhythm','O teu ritmo'],
 'Ändere die Schläge und spiele mit. „&“ bedeutet „und“. Eine Pause ist still.':['Change the sounds and play along. Count “&” as “and”. Stay silent for a rest.','Muda os sons e toca ao mesmo tempo. Lê «&» como «e». Na pausa, mantém o silêncio.'],
 'Abspielen':['Play','Reproduzir'],

@@ -38,6 +38,7 @@ https://www.planet-schule.de/schwerpunkt/klassische-klaenge/jugendsinfonieorches
 Materialien und Lizenzen
 Die Lerntexte, Aufgaben, Lösungsvorschläge, grafischen Beispiele und SVG-Illustrationen wurden für Taktklar erstellt. Die erwähnten bekannten Songs dienen als Hinweise zum Weiterhören. Die Tonbeispiele enthalten keine Ausschnitte aus diesen Aufnahmen.
 Audio · Eigene Arrangements, aufgenommene Instrumente und Körperklänge. Die Beispiele 22 und 23 enthalten Klänge aus der lokal installierten Apple-Mediathek. Einzelbelege und Lizenzen stehen in audio/README.md und audio/STROMAUF.md.
+Drum samples provided by DrumGizmo.org · 05–11 · DRSKit von Lars Muldjord und Bent Bisballe Nyeng, SFZ von kinwie, Stereomischung von Audizer. Schnitt, EQ, Pegel und Kodierung für die Hörübungen angepasst. https://drumgizmo.org/wiki/doku.php?id=kits:drskit · https://creativecommons.org/licenses/by/4.0/
 Schrift · Plus Jakarta Sans, SIL Open Font License 1.1, lokal über Fontsource. Siehe assets/FONT-LICENSE.txt und https://fontsource.org/fonts/plus-jakarta-sans
 Symbole · Lucide, Lizenztext in assets/ICONS-LICENSE.txt und https://lucide.dev/
 Die lokalen Lern- und Prüfungsaufgaben funktionieren ohne Internet.
